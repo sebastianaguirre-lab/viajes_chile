@@ -117,3 +117,45 @@ hr {
     background-color: #0aa8bd;
     color: var(--color-blanco);
 }
+
+
+/* Footer celeste */
+.footer {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+.footer h3 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.redes-sociales a {
+    color: var(--color-blanco);
+    font-size: 1.8rem;
+    margin-left: 0.8rem;
+    text-decoration: none;
+}
+
+.redes-sociales a:hover {
+    color: #0b0b0b;
+}
+
+/* Ajustes responsive */
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 70vh;
+        min-height: 420px;
+    }
+
+    h2 {
+        font-size: 1.35rem;
+    }
+
+    .redes-sociales a {
+        margin: 0 0.4rem;
+    }
+}
+
