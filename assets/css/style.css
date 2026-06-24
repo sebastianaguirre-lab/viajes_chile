@@ -57,3 +57,10 @@ hr {
 .nav-link:hover {
     color: var(--color-principal);
 }
+
+/* Carrusel principal */
+.carousel-item img {
+    height: 100vh;
+    min-height: 520px;
+    object-fit: cover;
+}
