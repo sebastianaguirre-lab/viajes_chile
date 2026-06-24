@@ -64,3 +64,40 @@ hr {
     min-height: 520px;
     object-fit: cover;
 }
+
+/* Seccion quienes somos */
+.icono-seccion {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+#quienes-somos p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* Estilos de cards */
+.card {
+    background-color: var(--color-principal);
+    border: 1px solid #d9f8fc;
+    border-radius: 4px;
+    color: var(--color-blanco);
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
