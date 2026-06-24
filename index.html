@@ -179,7 +179,33 @@
                         </div>
                     </div>
                 </div>
-            </section>                        
+            </section>   
+            
+            <section id="contacto" class="container py-5">
+                <h2 class="text-center mb-4">Contacto</h2>
+                <hr>
+
+                <form id="formularioContacto" class="pt-4">
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="Ingresa tu nombre" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="asunto" class="form-label">Asunto</label>
+                        <input type="text" class="form-control" id="asunto" placeholder="Ingresa el asunto" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label">Mensaje</label>
+                        <textarea class="form-control" id="mensaje" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-principal" data-bs-toggle="tooltip" data-bs-placement="right" title="Presiona para enviar tu mensaje">
+                        Enviar
+                    </button>
+                </form>
+            </section>            
         </main>
 
         <!-- jQuery 3.7.1 -->

@@ -101,3 +101,19 @@ hr {
     font-size: 0.9rem;
     line-height: 1.5;
 }
+
+/* Formulario contacto */
+.form-control {
+    border-radius: 4px;
+}
+
+.btn-principal {
+    background-color: var(--color-principal);
+    border: none;
+    color: var(--color-blanco);
+}
+
+.btn-principal:hover {
+    background-color: #0aa8bd;
+    color: var(--color-blanco);
+}

@@ -23,4 +23,11 @@ $(document).ready(function () {
             $("#navbar").removeClass("scrolled");
         }
     });
+
+    // Alert formulario
+    $("#formularioContacto").submit(function (event) {
+        event.preventDefault();
+        alert("Mensaje enviado correctamente.");
+        this.reset();
+    });
 });
