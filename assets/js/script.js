@@ -14,4 +14,13 @@ $(document).ready(function () {
             scrollTop: $(destino).offset().top - 70
         }, 600);
     });
+
+    // Cambia navbar al hacer scroll
+    $(window).scroll(function () {
+        if ($(this).scrollTop() > 80) {
+            $("#navbar").addClass("scrolled");
+        } else {
+            $("#navbar").removeClass("scrolled");
+        }
+    });
 });

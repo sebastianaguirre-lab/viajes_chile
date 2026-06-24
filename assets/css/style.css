@@ -28,3 +28,32 @@ hr {
     border-color: var(--color-principal);
     opacity: 0.6;
 }
+
+/* Cambie color del navbar */
+.navbar {
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+}
+
+.navbar.scrolled {
+    background-color: #0b0b0b;
+}
+
+.navbar-brand {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.logo {
+    height: 32px;
+    width: 32px;
+}
+
+.nav-link {
+    color: var(--color-blanco);
+    font-weight: 400;
+}
+
+.nav-link:hover {
+    color: var(--color-principal);
+}
