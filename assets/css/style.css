@@ -1,0 +1,30 @@
+/* Estilos generales */
+:root {
+    --color-principal: #13c6dd;
+    --color-oscuro: #000000;
+    --color-blanco: #ffffff;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fondo y fuente */
+body {
+    background-color: var(--color-oscuro);
+    color: var(--color-blanco);
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Titulos de secciones */
+h2 {
+    font-size: 1.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+hr {
+    border-color: var(--color-principal);
+    opacity: 0.6;
+}

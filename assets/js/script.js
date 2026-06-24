@@ -5,5 +5,13 @@ $(document).ready(function () {
         new bootstrap.Tooltip(tooltipTriggerList[i]);
     }
 
+    // Smooth scroll menu
+    $(".navbar a[href^='#']").click(function (event) {
+        event.preventDefault();
 
+        var destino = $(this).attr("href");
+        $("html, body").animate({
+            scrollTop: $(destino).offset().top - 70
+        }, 600);
+    });
 });
